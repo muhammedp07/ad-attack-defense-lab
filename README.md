@@ -1,8 +1,10 @@
-# AD Attack & Defense Lab
+# Active Directory Attack & Defense
 
-A 2-week series where I learn Active Directory attacks, detect them, and write them up like client deliverables.
+Hands-on writeups covering common Active Directory attack techniques — enumeration, Kerberos abuse, credential attacks, and privilege escalation — plus the detection side (SIEM logging for the same attacks).
 
-## Progress
-| Day | Topic | Link |
-|-----|-------|------|
-| 1 | AD fundamentals + Kerberos | [notes](notes/01-ad-fundamentals.md) |
+## Writeups
+
+| Technique | Writeup |
+|---|---|
+| AD fundamentals & Kerberos authentication flow | [notes](notes/ad-fundamentals.md) |
+| AS-REP Roasting, DRSUAPI/DCSync, Pass-the-Hash (full DC compromise) | [writeup](notes/attacktive-directory.md) |
