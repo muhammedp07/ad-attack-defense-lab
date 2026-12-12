@@ -9,3 +9,4 @@ Hands-on writeups covering common Active Directory attack techniques — enumera
 | AD fundamentals & Kerberos authentication flow | [notes](notes/01-ad-fundamentals.md) |
 | AS-REP Roasting, DRSUAPI/DCSync, Pass-the-Hash (full DC compromise) | [writeup](notes/02-attacktive-directory.md) |
 | SMB/LDAP enumeration (NetExec, ldapsearch) | [notes](notes/03-smb-ldap-enumeration.md) |
+| Password spraying (lockout policy, NetExec, Kerbrute) | [notes](notes/password-spraying.md) |
