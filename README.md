@@ -10,3 +10,4 @@ Hands-on writeups covering common Active Directory attack techniques — enumera
 | AS-REP Roasting, DRSUAPI/DCSync, Pass-the-Hash (full DC compromise) | [writeup](notes/02-attacktive-directory.md) |
 | SMB/LDAP enumeration (NetExec, ldapsearch) | [notes](notes/03-smb-ldap-enumeration.md) |
 | Password spraying (lockout policy, NetExec, Kerbrute) | [notes](notes/04-password-spraying.md) |
+| Lateral movement — pass-the-hash (wmiexec, psexec, smbexec) | [notes](notes/05-lateral-movement-pth.md) |
